@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:16:44Z",
+ "generated_at": "2026-12-13T17:21:36Z",
  "note": "Listed-company splits come from NSE quarterly shareholding filings; private companies are curated from public records. NRIs are counted on the Indian side.",
  "companies": [
   {
@@ -38,7 +38,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "nestle-india",
@@ -76,7 +77,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "britannia",
@@ -115,7 +117,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "company_id": "itc",
@@ -148,7 +151,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "dabur",
@@ -191,7 +195,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "marico",
@@ -229,7 +234,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "godrejcp",
@@ -272,7 +278,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "colpal",
@@ -310,7 +317,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "pghh",
@@ -353,7 +361,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "gillette-india",
@@ -396,7 +405,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "emami",
@@ -439,7 +449,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "jyothy",
@@ -477,7 +488,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "tataconsumer",
@@ -515,7 +527,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "vbl",
@@ -553,7 +566,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "patanjali-foods",
@@ -591,7 +605,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bajajcon",
@@ -629,7 +644,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "zydus-wellness",
@@ -667,7 +683,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "pidilite",
@@ -710,7 +727,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "asianpaints",
@@ -753,7 +771,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bergerpaints",
@@ -791,7 +810,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bata-india",
@@ -829,7 +849,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "relaxo",
@@ -867,7 +888,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "liberty",
@@ -900,7 +922,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "titan",
@@ -938,7 +961,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "timex-india",
@@ -1014,7 +1038,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "tatamotors",
@@ -1057,7 +1082,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "mahindra",
@@ -1105,7 +1131,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "hero",
@@ -1143,7 +1170,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bajajauto",
@@ -1186,7 +1214,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "tvs",
@@ -1224,7 +1253,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "eicher",
@@ -1267,7 +1297,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "mrf",
@@ -1310,7 +1341,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "havells",
@@ -1348,7 +1380,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "voltas",
@@ -1386,7 +1419,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bluestar",
@@ -1429,7 +1463,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "whirlpool-india",
@@ -1467,7 +1502,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "symphony",
@@ -1505,7 +1541,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "vguard",
@@ -1543,7 +1580,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bajajelec",
@@ -1586,7 +1624,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "crompton",
@@ -1619,7 +1658,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "dixon",
@@ -1657,7 +1697,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "krbl",
@@ -1700,7 +1741,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ltfoods",
@@ -1738,7 +1780,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "awl",
@@ -1776,7 +1819,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bikaji",
@@ -1814,7 +1858,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "hatsun",
@@ -1852,7 +1897,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "jubilant",
@@ -1890,7 +1936,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "page",
@@ -1928,7 +1975,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "unitedspirits",
@@ -1971,7 +2019,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ubl",
@@ -2019,7 +2068,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "torrent",
@@ -2057,7 +2107,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "cipla",
@@ -2100,7 +2151,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "sunpharma",
@@ -2138,7 +2190,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "glaxo-india",
@@ -2176,7 +2229,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "abbott-india",
@@ -2252,7 +2306,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "parle-products",
@@ -3144,7 +3199,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "airtel",
@@ -3187,7 +3243,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "vi",
@@ -3235,7 +3292,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "dmart",
@@ -3273,7 +3331,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "trent",
@@ -3311,7 +3370,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "nykaa",
@@ -3349,7 +3409,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "eternal",
@@ -3382,7 +3443,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "swiggy",
@@ -3415,7 +3477,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "paytm",
@@ -3448,7 +3511,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "westlife",
@@ -3491,7 +3555,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "devyani",
@@ -3529,7 +3594,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "radico",
@@ -3567,7 +3633,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "sula",
@@ -3605,7 +3672,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bectors",
@@ -3643,7 +3711,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "vadilal",
@@ -3681,7 +3750,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "dodla",
@@ -3719,7 +3789,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "heritage",
@@ -3757,7 +3828,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "parag",
@@ -3795,7 +3867,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 27-Nov-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ccl",
@@ -3833,7 +3906,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "hyundai-india",
@@ -3871,7 +3945,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ashokley",
@@ -3914,7 +3989,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "olaelectric",
@@ -3952,7 +4028,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 02-Nov-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "forcemotors",
@@ -3990,7 +4067,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ceat",
@@ -4028,7 +4106,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "apollotyre",
@@ -4076,7 +4155,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "jktyre",
@@ -4119,7 +4199,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "exide",
@@ -4157,7 +4238,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "amararaja",
@@ -4195,7 +4277,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "kansai",
@@ -4233,7 +4316,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "akzo",
@@ -4304,7 +4388,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "cera",
@@ -4342,7 +4427,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "hindware",
@@ -4380,7 +4466,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "kajaria",
@@ -4418,7 +4505,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "astral",
@@ -4456,7 +4544,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "supreme",
@@ -4494,7 +4583,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "finolexpipes",
@@ -4532,7 +4622,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "finolexcables",
@@ -4570,7 +4661,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "polycab",
@@ -4608,7 +4700,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "rrkabel",
@@ -4646,7 +4739,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "orientelec",
@@ -4684,7 +4778,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ifb",
@@ -4722,7 +4817,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ttk",
@@ -4760,7 +4856,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "stovekraft",
@@ -4798,7 +4895,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "cello",
@@ -4836,7 +4934,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "laopala",
@@ -4874,7 +4973,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "greenply",
@@ -4912,7 +5012,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "centuryply",
@@ -4955,7 +5056,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ultratech",
@@ -4998,7 +5100,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ambuja",
@@ -5041,7 +5144,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ablbl",
@@ -5079,7 +5183,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "arvindfashions",
@@ -5117,7 +5222,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "raymond-lifestyle",
@@ -5155,7 +5261,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "rupa",
@@ -5193,7 +5300,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "dollar",
@@ -5231,7 +5339,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "luxind",
@@ -5269,7 +5378,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "manyavar",
@@ -5307,7 +5417,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "campus",
@@ -5345,7 +5456,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "metrobrands",
@@ -5388,7 +5500,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "khadim",
@@ -5421,7 +5534,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "vip",
@@ -5464,7 +5578,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "safari",
@@ -5502,7 +5617,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "kalyan",
@@ -5540,7 +5656,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "indigo-air",
@@ -5583,7 +5700,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "irctc",
@@ -5621,7 +5739,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "lic",
@@ -5659,7 +5778,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "ioc",
@@ -5702,7 +5822,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "bpcl",
@@ -5745,7 +5866,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "hpcl",
@@ -5783,7 +5905,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "castrol",
@@ -5821,7 +5944,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "gulfoil",
@@ -5864,7 +5988,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "3m-india",
@@ -5902,7 +6027,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "doms",
@@ -5945,7 +6071,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "camlin",
@@ -5983,7 +6110,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "linc",
@@ -6016,7 +6144,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "godfrey",
@@ -6059,7 +6188,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "gopal",
@@ -6097,7 +6227,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "kwality-walls",
@@ -6135,7 +6266,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "company_id": "mdh",
@@ -8509,7 +8641,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Surf Excel Detergent",
@@ -8554,7 +8687,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Rin Detergent",
@@ -8599,7 +8733,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vim Dishwash",
@@ -8645,7 +8780,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Lux Soap",
@@ -8690,7 +8826,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Lifebuoy Soap",
@@ -8735,7 +8872,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dove Soap",
@@ -8781,7 +8919,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Pears Soap",
@@ -8826,7 +8965,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Hamam Soap",
@@ -8871,7 +9011,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Liril Soap",
@@ -8915,7 +9056,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Pond's Cream",
@@ -8961,7 +9103,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vaseline Petroleum Jelly",
@@ -9005,7 +9148,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Lakmé Cosmetics",
@@ -9050,7 +9194,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Clinic Plus Shampoo",
@@ -9095,7 +9240,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sunsilk Shampoo",
@@ -9139,7 +9285,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "TRESemmé Shampoo",
@@ -9183,7 +9330,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Indulekha Hair Oil",
@@ -9227,7 +9375,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Close-Up Toothpaste",
@@ -9272,7 +9421,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Pepsodent Toothpaste",
@@ -9316,7 +9466,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Brooke Bond Tea",
@@ -9367,7 +9518,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bru Coffee",
@@ -9412,7 +9564,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Lipton Tea",
@@ -9457,7 +9610,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Kissan Ketchup & Jam",
@@ -9503,7 +9657,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Knorr Soups",
@@ -9548,7 +9703,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Annapurna Namak",
@@ -9595,7 +9751,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Horlicks",
@@ -9640,7 +9797,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Boost Malt Drink",
@@ -9684,7 +9842,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Glow & Lovely Cream",
@@ -9730,7 +9889,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Maggi Noodles",
@@ -9776,7 +9936,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Nescafé Coffee",
@@ -9821,7 +9982,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "KitKat Chocolate",
@@ -9866,7 +10028,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Munch Chocolate",
@@ -9911,7 +10074,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Milkybar",
@@ -9956,7 +10120,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Milkmaid Condensed Milk",
@@ -10001,7 +10166,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Cerelac Baby Food",
@@ -10045,7 +10211,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Everyday Dairy Whitener",
@@ -10090,7 +10257,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Polo Mints",
@@ -10135,7 +10303,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tiger Biscuit",
@@ -10183,7 +10352,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "product": "Good Day Biscuit",
@@ -10230,7 +10400,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "product": "Marie Gold Biscuit",
@@ -10276,7 +10447,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "product": "Bourbon Biscuit",
@@ -10322,7 +10494,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "product": "NutriChoice Biscuit",
@@ -10368,7 +10541,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "product": "Milk Bikis",
@@ -10414,7 +10588,8 @@
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
    ],
-   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign."
+   "override_note": "The promoter stake is held through UK-incorporated Associated Biscuits International but is controlled by the Indian Wadia group, so it is counted as Indian here. The exchange filing itself tags it as foreign.",
+   "stale": true
   },
   {
    "product": "Aashirvaad Atta",
@@ -10456,7 +10631,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sunfeast Biscuits",
@@ -10497,7 +10673,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bingo Chips",
@@ -10538,7 +10715,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Yippee Noodles",
@@ -10579,7 +10757,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Classmate Notebooks",
@@ -10619,7 +10798,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vivel Soap",
@@ -10659,7 +10839,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Fiama Body Wash",
@@ -10699,7 +10880,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Savlon Antiseptic",
@@ -10738,7 +10920,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Mangaldeep Agarbatti",
@@ -10778,7 +10961,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Gold Flake Cigarettes",
@@ -10818,7 +11002,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dabur Chyawanprash",
@@ -10869,7 +11054,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dabur Amla Hair Oil",
@@ -10919,7 +11105,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vatika Hair Oil",
@@ -10969,7 +11156,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Real Fruit Juice",
@@ -11019,7 +11207,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Hajmola Digestive",
@@ -11068,7 +11257,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Odonil Air Freshener",
@@ -11117,7 +11307,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Meswak Toothpaste",
@@ -11166,7 +11357,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Babool Toothpaste",
@@ -11215,7 +11407,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dabur Red Toothpaste",
@@ -11265,7 +11458,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Parachute Coconut Oil",
@@ -11311,7 +11505,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Saffola Edible Oil",
@@ -11357,7 +11552,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Nihar Hair Oil",
@@ -11402,7 +11598,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Livon Hair Serum",
@@ -11446,7 +11643,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Set Wet Gel",
@@ -11491,7 +11689,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Cinthol Soap",
@@ -11541,7 +11740,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Godrej No.1 Soap",
@@ -11591,7 +11791,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Godrej Expert Hair Colour",
@@ -11642,7 +11843,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Good Knight Repellent",
@@ -11692,7 +11894,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "HIT Insect Spray",
@@ -11742,7 +11945,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Aer Air Freshener",
@@ -11792,7 +11996,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Colgate Toothpaste",
@@ -11838,7 +12043,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Palmolive Soap",
@@ -11882,7 +12088,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Whisper Sanitary Pads",
@@ -11932,7 +12139,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vicks VapoRub",
@@ -11983,7 +12191,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Old Spice",
@@ -12033,7 +12242,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Gillette Razor",
@@ -12085,7 +12295,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Venus Razor",
@@ -12134,7 +12345,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Emami products (Navratna, BoroPlus, Zandu)",
@@ -12185,7 +12397,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Navratna Hair Oil",
@@ -12236,7 +12449,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "BoroPlus Cream",
@@ -12286,7 +12500,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Zandu Balm",
@@ -12336,7 +12551,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Kesh King Hair Oil",
@@ -12386,7 +12602,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Fair and Handsome Cream",
@@ -12435,7 +12652,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Ujala Fabric Whitener",
@@ -12480,7 +12698,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Exo Dishwash",
@@ -12525,7 +12744,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Henko Detergent",
@@ -12569,7 +12789,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Pril Dishwash",
@@ -12613,7 +12834,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Margo Soap",
@@ -12658,7 +12880,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Maxo Mosquito Repellent",
@@ -12702,7 +12925,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tata Salt",
@@ -12747,7 +12971,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tata Tea",
@@ -12793,7 +13018,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tetley Tea",
@@ -12837,7 +13063,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tata Sampann Dals & Spices",
@@ -12882,7 +13109,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Himalayan Mineral Water",
@@ -12926,7 +13154,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Varun Beverages (Pepsi bottler)",
@@ -12971,7 +13200,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Ruchi Gold Edible Oil",
@@ -13016,7 +13246,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Nutrela Soya Chunks",
@@ -13060,7 +13291,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Patanjali Ghee & Foods",
@@ -13106,7 +13338,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bajaj Almond Drops Hair Oil",
@@ -13152,7 +13385,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Complan Health Drink",
@@ -13196,7 +13430,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Glucon-D Glucose Powder",
@@ -13242,7 +13477,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Nycil Prickly Heat Powder",
@@ -13286,7 +13522,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sugar Free Sweetener",
@@ -13331,7 +13568,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "EverYuth Scrub",
@@ -13375,7 +13613,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Fevicol Adhesive",
@@ -13424,7 +13663,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Fevikwik Instant Glue",
@@ -13474,7 +13714,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "M-Seal Sealant",
@@ -13524,7 +13765,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dr. Fixit Waterproofing",
@@ -13573,7 +13815,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Asian Paints",
@@ -13625,7 +13868,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Berger Paints",
@@ -13670,7 +13914,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bata Shoes",
@@ -13716,7 +13961,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Power Sports Shoes",
@@ -13761,7 +14007,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Relaxo Footwear",
@@ -13807,7 +14054,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sparx Shoes",
@@ -13852,7 +14100,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Flite Slippers",
@@ -13897,7 +14146,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Liberty Shoes",
@@ -13938,7 +14188,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Titan Watch",
@@ -13984,7 +14235,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Fastrack Watch",
@@ -14029,7 +14281,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sonata Watch",
@@ -14074,7 +14327,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tanishq Jewellery",
@@ -14118,7 +14372,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Timex Watch",
@@ -14214,7 +14469,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Tata Cars & Trucks",
@@ -14267,7 +14523,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Mahindra Vehicles",
@@ -14326,7 +14583,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Hero Motorcycles",
@@ -14374,7 +14632,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bajaj Motorcycles",
@@ -14427,7 +14686,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "TVS Motorcycles & Scooters",
@@ -14474,7 +14734,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Royal Enfield Motorcycles",
@@ -14526,7 +14787,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "MRF Tyres",
@@ -14577,7 +14839,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Havells Electricals",
@@ -14623,7 +14886,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Lloyd Appliances",
@@ -14668,7 +14932,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Voltas Air Conditioner",
@@ -14713,7 +14978,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Blue Star Air Conditioner",
@@ -14764,7 +15030,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Whirlpool Appliances",
@@ -14810,7 +15077,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Symphony Air Cooler",
@@ -14855,7 +15123,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "V-Guard Stabilizers & Fans",
@@ -14901,7 +15170,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bajaj Fans & Appliances",
@@ -14953,7 +15223,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Crompton Fans & Pumps",
@@ -14994,7 +15265,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dixon (contract electronics maker)",
@@ -15039,7 +15311,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "India Gate Basmati Rice",
@@ -15090,7 +15363,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Daawat Basmati Rice",
@@ -15136,7 +15410,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Fortune Edible Oil",
@@ -15182,7 +15457,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bikaji Bhujia & Snacks",
@@ -15228,7 +15504,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Arun Ice Cream",
@@ -15273,7 +15550,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Hatsun Milk Products",
@@ -15318,7 +15596,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Domino's Pizza (India operations)",
@@ -15364,7 +15643,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Jockey Innerwear (India)",
@@ -15410,7 +15690,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "McDowell's No.1 Whisky",
@@ -15461,7 +15742,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Royal Challenge Whisky",
@@ -15510,7 +15792,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Kingfisher Beer",
@@ -15565,7 +15848,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Torrent Pharma medicines",
@@ -15612,7 +15896,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Cipla medicines",
@@ -15662,7 +15947,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sun Pharma medicines (Volini, Revital)",
@@ -15709,7 +15995,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "GSK medicines (Calpol, Crocin)",
@@ -15755,7 +16042,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Abbott medicines (Digene, Brufen)",
@@ -15846,7 +16134,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "The Derma Co Skincare",
@@ -15891,7 +16180,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Parle-G Biscuit",
@@ -18958,7 +19248,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Independence Staples",
@@ -19008,7 +19299,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Jio Telecom & JioMart",
@@ -19060,7 +19352,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Reliance Retail (Smart Bazaar)",
@@ -19111,7 +19404,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Airtel Telecom",
@@ -19162,7 +19456,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vi Telecom",
@@ -19219,7 +19514,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "DMart Stores",
@@ -19265,7 +19561,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Westside Stores",
@@ -19309,7 +19606,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Zudio Stores",
@@ -19353,7 +19651,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Nykaa Beauty Retail",
@@ -19397,7 +19696,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Zomato Food Delivery",
@@ -19436,7 +19736,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Blinkit Quick Commerce",
@@ -19475,7 +19776,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Swiggy & Instamart",
@@ -19515,7 +19817,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Paytm Payments",
@@ -19554,7 +19857,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "McDonald's (West & South India)",
@@ -19605,7 +19909,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "KFC (India operations)",
@@ -19649,7 +19954,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Pizza Hut (India operations)",
@@ -19693,7 +19999,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Magic Moments Vodka",
@@ -19737,7 +20044,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "8PM Whisky",
@@ -19782,7 +20090,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Sula Wine",
@@ -19827,7 +20136,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Cremica Biscuits & Sauces",
@@ -19871,7 +20181,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "English Oven Bread",
@@ -19915,7 +20226,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Vadilal Ice Cream",
@@ -19960,7 +20272,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dodla Milk",
@@ -20005,7 +20318,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Heritage Milk",
@@ -20050,7 +20364,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Gowardhan Ghee & Dairy",
@@ -20095,7 +20410,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 27-Nov-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Go Cheese",
@@ -20139,7 +20455,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 27-Nov-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Continental Coffee",
@@ -20183,7 +20500,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Hyundai Cars",
@@ -20230,7 +20548,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Ashok Leyland Trucks & Buses",
@@ -20280,7 +20599,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Ola Electric Scooters",
@@ -20326,7 +20646,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 02-Nov-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Force Traveller",
@@ -20372,7 +20693,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "CEAT Tyres",
@@ -20417,7 +20739,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Apollo Tyres",
@@ -20472,7 +20795,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "JK Tyres",
@@ -20522,7 +20846,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Exide Batteries",
@@ -20567,7 +20892,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Amaron Batteries",
@@ -20612,7 +20938,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Nerolac Paints",
@@ -20657,7 +20984,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dulux Paints",
@@ -20742,7 +21070,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Cera Sanitaryware",
@@ -20786,7 +21115,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Hindware Sanitaryware",
@@ -20830,7 +21160,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Kajaria Tiles",
@@ -20875,7 +21206,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Astral Pipes",
@@ -20920,7 +21252,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Supreme Pipes & Furniture",
@@ -20966,7 +21299,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Finolex Pipes",
@@ -21011,7 +21345,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Finolex Wires & Cables",
@@ -21057,7 +21392,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Polycab Wires & Fans",
@@ -21102,7 +21438,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "RR Kabel Wires",
@@ -21147,7 +21484,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Orient Fans",
@@ -21192,7 +21530,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "IFB Washing Machines",
@@ -21237,7 +21576,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Prestige Pressure Cookers",
@@ -21283,7 +21623,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Pigeon Kitchenware",
@@ -21328,7 +21669,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Cello Houseware & Bottles",
@@ -21373,7 +21715,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "La Opala Dinnerware",
@@ -21418,7 +21761,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Greenply Plywood",
@@ -21462,7 +21806,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Century Ply",
@@ -21512,7 +21857,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "UltraTech Cement",
@@ -21562,7 +21908,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Ambuja Cement",
@@ -21612,7 +21959,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "ACC Cement",
@@ -21661,7 +22009,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Louis Philippe Apparel",
@@ -21705,7 +22054,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Van Heusen Apparel (India)",
@@ -21749,7 +22099,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Allen Solly Apparel",
@@ -21793,7 +22144,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Peter England Apparel",
@@ -21837,7 +22189,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Flying Machine Jeans",
@@ -21881,7 +22234,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "US Polo Assn (India)",
@@ -21926,7 +22280,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Raymond Suitings",
@@ -21971,7 +22326,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Park Avenue Apparel",
@@ -22015,7 +22371,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Rupa Innerwear",
@@ -22060,7 +22417,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Dollar Innerwear",
@@ -22106,7 +22464,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Lux Cozi Innerwear",
@@ -22151,7 +22510,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Manyavar Ethnic Wear",
@@ -22196,7 +22556,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Campus Shoes",
@@ -22241,7 +22602,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Metro Shoes",
@@ -22290,7 +22652,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Mochi Footwear",
@@ -22340,7 +22703,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Khadim's Footwear",
@@ -22380,7 +22744,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "VIP Luggage",
@@ -22431,7 +22796,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Skybags",
@@ -22481,7 +22847,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Safari Luggage",
@@ -22527,7 +22894,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Kalyan Jewellers",
@@ -22572,7 +22940,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "IndiGo Airlines",
@@ -22623,7 +22992,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "IRCTC Rail Booking & Rail Neer",
@@ -22668,7 +23038,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "LIC Insurance",
@@ -22713,7 +23084,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "IndianOil Petrol Pumps",
@@ -22763,7 +23135,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Indane LPG",
@@ -22813,7 +23186,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Bharat Petroleum & Bharatgas",
@@ -22864,7 +23238,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "HP Petrol Pumps & HP Gas",
@@ -22910,7 +23285,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Castrol Engine Oil",
@@ -22955,7 +23331,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Gulf Engine Oil",
@@ -23005,7 +23382,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Scotch-Brite Scrubbers",
@@ -23050,7 +23428,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Post-it Notes",
@@ -23095,7 +23474,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "DOMS Pencils & Stationery",
@@ -23145,7 +23525,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Camlin & Camel Stationery",
@@ -23191,7 +23572,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Linc Pens",
@@ -23231,7 +23613,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Four Square & Marlboro (India)",
@@ -23281,7 +23664,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Gopal Namkeen",
@@ -23326,7 +23710,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Kwality Wall's Ice Cream",
@@ -23372,7 +23757,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "Magnum Ice Cream",
@@ -23416,7 +23802,8 @@
    "confidence": "high",
    "sources": [
     "NSE shareholding pattern (quarter ended 30-Sep-2026)"
-   ]
+   ],
+   "stale": true
   },
   {
    "product": "MDH Masala",
